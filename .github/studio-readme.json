@@ -1,0 +1,17 @@
+{
+  "title": "cpp_starter",
+  "description": "C++ template repository, including some tools.",
+  "navigation": {
+    "Overview": "#overview",
+    "License": "#license",
+    "Support": "#support",
+    "Issues": "https://github.com/phenix3443/cpp_starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: GPL-3.0",
+      "url": "https://github.com/phenix3443/cpp_starter/blob/main/LICENSE",
+      "image": "https://img.shields.io/badge/license-GPL--3.0-blue"
+    }
+  ]
+}
